@@ -1,0 +1,7 @@
+.env
+packer_cache/
+**/output/*
+crash.log
+*.log
+*.pkrvars.hcl
+!*.auto.pkrvars.hcl

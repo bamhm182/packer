@@ -1,0 +1,10 @@
+# Image Factory schematic for the Talos images. Its ID is the SHA-256 of the
+# canonical YAML, so the same file always gives the same ID; get it with
+#   curl -s -X POST --data-binary @schematic.yaml https://factory.talos.dev/schematics
+# and put it in local.schematic_id. Factory images are reproducible, so the
+# image checksum can be pinned too.
+customization:
+  systemExtensions:
+    officialExtensions:
+      # Reports the guest's addresses to libvirt, like the other Linux images
+      - siderolabs/qemu-guest-agent
