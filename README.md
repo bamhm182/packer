@@ -39,4 +39,4 @@ See the README in each directory for host-specific variables and notes.
 
 ## License
 
-See `LICENSE` once one is added.
+[MIT](LICENSE)
